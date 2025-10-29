@@ -1,0 +1,48 @@
+==============================================
+ System Health Report - 2025-10-29 08:56:22
+==============================================
+System Date and Time: Wed Oct 29 08:56:23 UTC 2025
+
+Uptime:
+ 08:56:23 up 14 min,  1 user,  load average: 0.00, 0.01, 0.00
+
+CPU Load:
+top - 08:56:23 up 14 min,  1 user,  load average: 0.00, 0.01, 0.00
+
+Memory Usage (in MB):
+               total        used        free      shared  buff/cache   available
+Mem:            3818         426        3406           3         105        3391
+Swap:           1024           0        1024
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G   68G  171G  29% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  955G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  504K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             238G   68G  171G  29% /mnt/c
+tmpfs           382M   20K  382M   1% /run/user/1000
+
+Top 5 Memory Consuming Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         196  0.0  0.5 107032 22016 ?        Ssl  08:46   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          42  0.0  0.3  50444 15372 ?        S<s  08:46   0:00 /usr/lib/systemd/systemd-journald
+systemd+     107  0.0  0.3  21456 12416 ?        Ss   08:46   0:00 /usr/lib/systemd/systemd-resolved
+root           1  0.2  0.3  21808 12404 ?        Ss   08:46   0:01 /sbin/init
+root         170  0.0  0.3 1755840 12160 ?       Ssl  08:46   0:00 /usr/libexec/wsl-pro-service -vv
+
+Service Status Check:
+nginx is NOT running ❌
+ssh is NOT running ❌
+
+Health check completed successfully at 2025-10-29 08:56:22
+
+--------------------------------------------------------------
