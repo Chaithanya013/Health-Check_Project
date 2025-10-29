@@ -30,7 +30,7 @@ It’s ideal for basic system monitoring or DevOps practice.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/healthcheck-script.git
+   git clone https://github.com/Chaithanya013/healthcheck-script.git
    cd healthcheck-script
    ```
 
@@ -70,10 +70,9 @@ You can modify the script to:
 ---
 
 ## 👨‍💻 Author
-**Chaithanya**  
-DevOps Enthusiast | System Automation Learner
+Name: Venuthurla Siva Chaithanya
+Email: chaithanyav.0203@gmail.com 
+GitHub: https://github.com/Chaithanya013
 
 ---
 
-## 🧾 License
-This project is open-source under the **MIT License**.
